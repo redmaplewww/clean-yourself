@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clean Yourself (Token Audit & Diet)"
+  short_description: "AI-led multi-agent token hemorrhage audit and safe reversible optimization"
+  default_prompt: "Audit my current AI agent setup and workflow for token waste (static bloat, prompt cache busts, context snowball, polling, and delegation leaks), run the fast scanner, and propose a prioritized P0/P1/P2 optimization plan."

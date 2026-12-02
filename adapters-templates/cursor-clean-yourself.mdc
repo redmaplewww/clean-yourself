@@ -1,0 +1,13 @@
+---
+description: Audit and reduce token consumption across Cursor rules, MCPs, context habits, and delegation workflows.
+globs:
+alwaysApply: false
+---
+
+# Clean Yourself — Cursor Token Audit & Diet
+
+When the user asks to audit or reduce token usage:
+1. **Mirror Self-Check**: List all active `.cursor/rules/*.mdc` (especially `alwaysApply: true`), `.cursorrules`, `AGENTS.md`, and active MCP servers in `.cursor/mcp.json` / `~/.cursor/mcp.json`.
+2. **Fast Scan (if Python available)**: Run `python -B scripts/audit.py --agent auto --workspace . --format compact` (or `--all`).
+3. **AI Bleed Hunt**: Identify always-on rules that should be `globs:`-scoped, duplicate instructions, bloated MCPs, huge `@file` context habits, and tasks that should run on cheaper/faster models.
+4. **Safe Prescription**: Present P0/P1/P2 fixes with estimated token savings and wait for confirmation before editing files. Never print or leak credentials.
